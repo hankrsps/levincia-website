@@ -4,7 +4,7 @@ import PageShell from "@/components/PageShell";
 import styles from "./gallery.module.css";
 
 export const metadata: Metadata = {
-  title: "Gallery | Levincia",
+  title: "Gallery",
   description: "Explore Levincia's custom gear, monster models and upcoming raid development previews.",
 };
 
@@ -67,8 +67,8 @@ const previews = [
     file: "astral-collection.webp",
     title: "Astral Collection",
     kind: "Model renders",
-    description: "The Astral Vanguard, Everdeep Ravager and Rift Colossus, plus companion pets, accessories and aura effects.",
-    alt: "Astral Collection render sheet with custom armor, creatures, pets, accessories and auras.",
+    description: "The Astral Vanguard, Everdeep Ravager and Rift Colossus, plus companion pets, prayer emblems and aura effects.",
+    alt: "Astral Collection render sheet with custom armor, creatures, pets, prayer emblems and auras.",
     width: 1678,
     height: 1090,
   },

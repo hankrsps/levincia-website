@@ -1,0 +1,142 @@
+.intro {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px 32px;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+}
+
+.intro h2 {
+  margin: 0 0 8px;
+  font: 700 clamp(1.5rem, 3vw, 2rem)/1.2 Georgia, serif;
+  color: #ead49d;
+}
+
+.intro p {
+  margin: 0;
+  max-width: 650px;
+  color: #aab7c7;
+  line-height: 1.65;
+}
+
+.intro .hint {
+  font-size: .85rem;
+  color: #dcb66b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  background: linear-gradient(145deg, #111c2c, #0a111c);
+  border: 1px solid rgba(220, 182, 107, .22);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 180ms ease;
+}
+
+.card:hover,
+.card:focus-within {
+  border-color: rgba(220, 182, 107, .72);
+}
+
+.art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  background: #080d16;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(220, 182, 107, .16);
+}
+
+.art:focus-visible {
+  outline: 3px solid #f4cf82;
+  outline-offset: -4px;
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.view {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(8, 13, 22, .92);
+  color: #f2dba9;
+  border: 1px solid rgba(220, 182, 107, .4);
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: .75rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.art:hover .view,
+.art:focus-visible .view {
+  opacity: 1;
+}
+
+.caption {
+  padding: 18px 20px 22px;
+}
+
+.caption .kind {
+  margin: 0 0 6px;
+  color: #dcb66b;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.caption h3 {
+  margin: 0 0 8px;
+  font: 700 1.3rem/1.3 Georgia, serif;
+  color: #f2e8d4;
+}
+
+.caption p {
+  margin: 0;
+  line-height: 1.6;
+  color: #aab7c7;
+  font-size: .9rem;
+}
+
+@media (max-width: 670px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .caption {
+    padding: 16px;
+  }
+}
+
+@media (hover: none) {
+  .view {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .view {
+    transition: none;
+  }
+}
